@@ -112,8 +112,8 @@ ServiceHive-Assignment-MLE-Ujjwal/
 #### 1. Clone the Repository:
 ```bash
 # Replace with your final repository URL
-git clone https://github.com/ujjwaltwri/ServiceHive-Assignment-MLE-Ujjwal.git
-cd ServiceHive-Assignment-MLE-Ujjwal
+git clone https://github.com/ujjwaltwri/Intelligent-Scene-Classification.git
+cd Intelligent-Scene-Classification
 ```
 
 #### 2. Set Up Environment Variables:
